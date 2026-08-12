@@ -5,7 +5,7 @@
 ![Peking University](https://img.shields.io/badge/Course-Peking%20University-red)
 ![GitHub](https://img.shields.io/badge/Platform-GitHub-black?logo=github)
 ![Status](https://img.shields.io/badge/Status-Completed-success)
-
+![Peking University](https://www.coursera.org/account/accomplishments/verify/UHF6HAJF5A1U)
 > A collection of programming exercises and implementations completed while studying **Fundamentals of Data Structures** from **Peking University**.
 
 > 北京大学《数据结构基础》课程学习项目，包含线性表、栈与队列、字符串、二叉树、树以及图等数据结构相关编程练习。
