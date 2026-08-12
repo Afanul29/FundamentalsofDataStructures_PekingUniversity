@@ -11,6 +11,7 @@
 > 北京大学《数据结构基础》课程学习项目，包含线性表、栈与队列、字符串、二叉树、树以及图等数据结构相关编程练习。
 
 ---
+https://www.coursera.org/account/accomplishments/verify/UHF6HAJF5A1U
 
 ## 📖 About This Project
 
