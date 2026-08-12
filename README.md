@@ -1,7 +1,7 @@
 # 📚 Fundamentals of Data Structures — Peking University
 
 ![C++](https://img.shields.io/badge/C%2B%2B-17-blue?logo=cplusplus)
-![Data Structures](https://img.shields.io/badge/Topic-Data%20Structures-orange?link=https://www.coursera.org/account/accomplishments/verify/UHF6HAJF5A1U
+![Data Structures](https://img.shields.io/badge/Topic-Data%20Structures-orange?link="https://www.coursera.org/account/accomplishments/verify/UHF6HAJF5A1U
 )
 ![Peking University](https://img.shields.io/badge/Course-Peking%20University-red)
 ![GitHub](https://img.shields.io/badge/Platform-GitHub-black?logo=github)
